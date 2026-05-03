@@ -18,8 +18,30 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "KraftHire | From skill to success",
-  description: "Human-first staffing and recruitment agency operating across India and the Gulf.",
+  metadataBase: new URL('https://krafthire.com'), // Replace with actual domain later
+  title: {
+    default: "KraftHire | Premium Staffing & Recruitment",
+    template: "%s | KraftHire"
+  },
+  description: "Human-first staffing and recruitment agency operating across India and the Gulf. We connect top companies with pre-vetted professionals.",
+  keywords: ["recruitment", "staffing", "jobs", "hiring", "India", "Gulf", "Middle East", "headhunting", "talent acquisition"],
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://krafthire.com",
+    title: "KraftHire | Premium Staffing & Recruitment",
+    description: "Human-first staffing and recruitment agency operating across India and the Gulf.",
+    siteName: "KraftHire",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "KraftHire | Premium Staffing & Recruitment",
+    description: "Human-first staffing and recruitment agency operating across India and the Gulf.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  }
 };
 
 export default function RootLayout({

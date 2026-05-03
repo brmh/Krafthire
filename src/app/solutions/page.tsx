@@ -1,4 +1,10 @@
 import * as React from "react"
+import { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Hiring Solutions",
+  description: "From permanent placement and executive search to contract hiring. KraftHire offers flexible solutions for every team, stage, and region.",
+}
 import { Button } from "@/components/ui/Button"
 import { CtaStrip } from "@/components/ui/CtaStrip"
 
